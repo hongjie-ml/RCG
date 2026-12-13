@@ -1,2 +1,2 @@
 # RCG
-Dual Solution Prediction and Refinement for Stabilizing Column Generation
+Stabilizing Column Generation via Dual Solution Prediction and Refinement
